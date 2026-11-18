@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register | Web Design Course</title>
+</head>
+
+<body>
+    <h1>Register for Web Design Course</h1>
+    <hr>
+    <h2>Registration</h2>
+    <form>
+        <label for="name">Full Name:</label>
+        <input type="text" id="name" name="name" placeholder="Full Name" required>
+        <br>
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" placeholder="example@email.com" required>
+        <br>
+        <label for="age">Age:</label>
+        <input type="number" id="age" name="age" placeholder="Age" required>
+        <br>
+        <label for="course">Choose a Course</label>
+        <select id="course" name="course" required>
+            <option value="" disabled selected>Choose a course</option>
+            <optgroup label="Beginner">
+                <option value="HTML and CSS">HTML and CSS</option>
+                <option value="JavaScript">JavaScript</option>
+            </optgroup>
+            <optgroup label="Advanced">
+                <option value="WordPress">WordPress</option>
+                <option value="Figma">Figma</option>
+            </optgroup>
+        </select>
+        <br>
+        <input type="radio" id="online" name="mode" value="online" required>
+        <label for="online">Online</label>
+        <input type="radio" id="classroom" name="mode" value="classroom" required>
+        <label for="classroom">Classroom</label>
+        <br>
+        <input type="checkbox" id="Certification" name="Certification" checked>
+        <label for="Certification">Certificate</label>
+        <br>
+        <input type="checkbox" id="Notes" name="Notes">
+        <label for="Notes">Notes</label>
+        <br>
+        <input type="checkbox" id="Recorded-Videos" name="Recorded-Videos">
+        <label for="Recorded-Videos">Recorded Videos</label>
+        <br>
+        <label for="Fee">Registration Fee:</label>
+        <input type="text" id="Fee" name="Fee" value="Rs 500" readonly>
+        <br>
+        <label for="Questions">Questions:</label>
+        <textarea id="Questions" name="Questions" rows="4" cols="20" maxlength="200" placeholder="Questions"></textarea>
+        <br>
+        <button type="submit">Register</button>
+        <button type="reset">Clear</button>
+    </form>
+    <h2>Course Fees</h2>
+    <table border="1">
+        <caption>Course Fees</caption>
+        <thead>
+            <tr>
+                <th>Level</th>
+                <th>Course</th>
+                <th>Fee</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td rowspan="2">Beginner</td>
+                <td>HTML and CSS</td>
+                <td>500</td>
+            </tr>
+            <tr>
+                <td>JavaScript</td>
+                <td>700</td>
+            </tr>
+            <tr>
+                <td rowspan="2">Advanced</td>
+                <td>WordPress</td>
+                <td>600</td>
+            </tr>
+            <tr>
+                <td>Figma</td>
+                <td>800</td>
+            </tr>
+        </tbody>
+        <tfoot>
+            <tr>
+                <th colspan="2">Registration Fee (all courses)</th>
+                <td>Rs 500</td>
+            </tr>
+        </tfoot>
+    </table>
+</body>
+
+</html>
