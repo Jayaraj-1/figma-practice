@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Contact | Green Leaf Tea Shop</title>
+    </head>
+    <body>
+        <h1>Contact Us &amp; Details</h1>
+        <hr>
+    <h2>Contact Us</h2>
+    <form action="">  
+        <label for="name">Name</label>  
+        <input type="text" id="name" name="name" placeholder="Name" required>
+        <br>
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="example@email.com" required>
+        <br>
+        <label for="number">Phone Number</label>
+        <input type="tel" id="number" name="number" placeholder="1234567890" maxlength="10" required>
+        <br>
+        <label for="reason">Reason For Contact</label>
+        <select name="reason" id="reason">
+            <option selected disabled value="">Choose a reason</option>
+            <option value="information">Information</option>
+            <option value="complaint">Complaint</option>
+            <option value="suggestion">Suggestion</option>
+            <option value="other">Other</option>
+        </select>
+        <br>
+        <br>
+        <p>Preferred Contact Method</p>
+        <label for="pref-email"><input type="radio" id="pref-email" name="pref-contact" value="email" required>Email</label>
+        <br>
+        <label for="pref-phone"><input type="radio" id="pref-phone" name="pref-contact" value="phone">Phone</label>
+        <br><br>
+        <label for="subscribe"><input type="checkbox" id="subscribe" name="subscribe" value="subscribe" checked>Subscribe To Offers</label>
+        <br>
+        <label for="message">Message</label>
+        <br>
+        <textarea name="message" id="message" rows="5" cols="20" placeholder="Write your message here..." required></textarea>
+        <br>
+       <button type="submit">Submit</button>
+       <button type="reset">Clear</button>
+    </form>
+    <h2>Opening Hours</h2>
+    <table border="1">
+        <caption>Working Hours &amp; Closing Time</caption>
+        <thead>
+            <tr>
+            <th>DAY</th>
+            <th>OPENING TIME</th>
+            <th>CLOSING TIME</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Monday</td>
+                <td>9:00 AM</td>
+                <td>6:00 PM</td>
+            </tr>
+            <tr>
+                <td>Tuesday</td>
+                <td>9:00 AM</td>
+                <td>6:00 PM</td>
+            </tr>
+            <tr>
+                <td>Wednesday</td>
+                <td>9:00 AM</td>
+                <td>6:00 PM</td>
+            </tr>
+            <tr>
+                <td>Thursday</td>
+                <td>9:00 AM</td>
+                <td>6:00 PM</td>
+            </tr>
+            <tr>
+                <td>Friday</td>
+                <td>9:00 AM</td>
+                <td>6:00 PM</td>
+            </tr>
+            <tr>
+                <td>Saturday</td>
+                <td>9:00 AM</td>
+                <td>6:00 PM</td>
+            </tr>
+            <tr>
+                <td>Sunday</td>
+                <td colspan="2" align="center">Closed</td>
+            </tr>
+        </tbody>
+    </table>
+    </body>
+</html>
