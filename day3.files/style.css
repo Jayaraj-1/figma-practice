@@ -1,0 +1,64 @@
+
+/*for paragraphs and list items */
+
+.note, ul a, ol {
+    font-family: "Agrave Pro", sans-serif;
+    color: rgb(0, 0, 0);
+}
+.note{
+    font-style: italic;
+}
+/*body*/
+body{
+    font-family: "Agrave Pro", sans-serif;
+    margin:0px;
+    padding: 20px;
+    background-color: #ffffff;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+/*for h1*/
+h1{
+    text-align: center;
+    background-color:#1F4E78;
+    color: #FFFFFF;
+    border: 8px solid lightgreen;
+    padding: 10px 20px;
+}
+h2{
+    margin-top: 15px;
+    border-bottom: 1px solid black;
+}
+
+/*for hedings*/
+h1, h2, h3 {
+    font-family: "Share Tech", sans-serif;
+}
+
+h2, h3 {
+    color: #000000;
+}
+
+#food {
+    color: #FF4500;
+}
+
+/*image*/
+img {
+    display: block;
+    width: 300px;
+    border: 2px solid black;
+    border-radius: 5px;
+}
+
+p {
+    font-family:"Agrave Pro", sans-serif;
+}
+.contact-link {
+text-align: center;
+}
+a{
+  text-decoration: none;
+  color: green;
+}  
