@@ -1,0 +1,64 @@
+h1 , h2, p{
+ font-family: "Ubuntu", sans-serif ;
+}
+body{
+    font-family: "Shantell Sans", sans-serif;
+    font-weight: bold;    
+    font-size: 18px;
+    line-height: 1.6;
+    margin: 0px;
+    padding: 20px;
+    background-color: #ddfdb0;
+    color: brown;
+}
+ul {
+    list-style: none;
+    padding: 0px;
+}
+h1, h2{
+    font-family: "Shantell Sans", sans-serif;
+}
+h1, .tagline{
+    text-align: center;
+    font-weight: bold;
+}
+.tagline {
+    color:rgb(120 42 39);
+}
+h1{
+    padding: 5px;
+    background-color: brown;
+    color: aliceblue;
+}
+h2{
+    border-bottom: 2px solid black;
+    margin-top: 40px;
+}
+
+img {
+ display:block;
+ margin: 0 auto;
+ border: 5px solid #000000;
+ border-radius: 5px;
+ width: 200px; 
+}
+
+.special{
+    padding: 10px;
+background-color: antiquewhite;
+   border-right: 5px solid brown;
+   font-weight: bold;
+   font-style: italic;
+}
+a {
+    text-decoration: none;
+    color: lightsalmon;
+}
+h2, #visit {
+    color: #914726;
+background-color: #feebcd;
+font-weight: bold;
+}
+li a{
+    font-weight: bold;
+}

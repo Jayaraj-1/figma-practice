@@ -2,7 +2,7 @@
 /*for paragraphs and list items */
 
 .note, ul a, ol {
-    font-family: "Agrave Pro", sans-serif;
+    font-family: "Ubuntu Static", sans-serif;
     color: rgb(0, 0, 0);
 }
 .note{
@@ -26,9 +26,15 @@ h1{
     border: 8px solid lightgreen;
     padding: 10px 20px;
 }
-h2{
+#food , h2{
+    background-color: black;
+    color: #FF4500;
+}
+h2 {
     margin-top: 15px;
     border-bottom: 1px solid black;
+    background-color: #000000;
+    color: #FF4500;
 }
 
 /*for hedings*/
@@ -40,13 +46,9 @@ h2, h3 {
     color: #000000;
 }
 
-#food {
-    color: #FF4500;
-}
-
 /*image*/
 img {
-    display: block;
+    display: block center;
     width: 300px;
     border: 2px solid black;
     border-radius: 5px;
