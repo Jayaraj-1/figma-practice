@@ -1,0 +1,121 @@
+/*Boader*/
+* {
+    box-sizing: border-box;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+}
+/*Menu*/
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 70px;
+    background-color: blanchedalmond;
+    padding: 10px;
+}
+/*Heading*/
+.brand {
+    font-size: 32px;
+    font-weight: bold;
+}
+/*Links*/
+a {
+    text-decoration: none;
+    color: #4169e1;
+}
+/*Farmer Points*/
+.features {
+    display: flex;
+    justify-content: space-evenly;
+    gap: 5px;
+
+}
+
+.feature {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    width: 70px;
+    padding: 10px;
+    border: 2px solid rgb(0 0 0);
+    border-radius: 10px;
+}
+
+/*Image*/
+.profile {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    border: 2px solid black;
+    border-radius: 50px;
+    padding: 10px;
+    margin-top: 10px;
+}
+
+.reversed {
+    display: flex;
+    flex-direction: row-reverse;
+
+}
+
+img {
+    display: flex;
+    width: 150px;
+    border-radius: 10px;
+}
+
+/*Text*/
+
+.profile-text {
+    padding: 30px;
+    background-color: bisque;
+    border-radius: 20px;
+}
+
+/*Shopping*/
+
+.shopping {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 0px;
+    list-style: none;
+}
+
+li {
+    display: flex;
+    justify-content: space-around;
+    flex-direction: row;
+    padding: 10px;
+    border: 3px solid black;
+    border-radius: 100px;
+    background-color: azure;
+}
+
+/*Tiles*/
+
+.wall {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+}
+
+.tile {
+    width: 120px;
+    padding: 5px;
+    border: 1px solid black;
+    background-color: aliceblue;
+    text-align: center;
+}
+
+/*Link*/
+.footer {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 5px;
+    border-top: 3px solid black;
+}
