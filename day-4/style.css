@@ -1,0 +1,61 @@
+* {
+    box-sizing: border-box;
+}
+body {
+    font-family: Asimovian, Arial, Helvetica, sans-serif ;
+    background-color: #d1ffd1;
+    line-height: 1.6;
+}
+/* header*/
+h1 {
+    text-align: center;
+    border-bottom: 1.5px solid rgb(0, 0, 0);
+}
+nav {
+    background-color: #7FFFD4;
+    display:flex;
+    justify-content: space-between;
+    height: 75px;
+    align-items: center;
+    font-weight: bold;
+    border: 2px solid black;
+    padding: 5px;
+}
+nav ul{
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 0px;
+    list-style: none;
+    align-items: center;
+}
+a{
+    text-decoration: none;
+    color:blue;
+}
+/*Notices*/
+.stack {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    text-align: center;
+    font-weight: bold;
+
+}
+/*Details*/
+.cards {
+display: flex;
+flex-wrap: wrap;
+justify-content: center;
+gap: 20px;
+background-color: blanchedalmond;
+}
+/*working and doctor details*/
+.card {
+    background-color: azure;
+    width: 250px;
+    padding: 10px;
+    border: 2.5px solid #7FFFD4;
+    border-radius: 10px;
+
+}
