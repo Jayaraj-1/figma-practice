@@ -26,6 +26,19 @@ nav {
   background-color: #7a0451;
   color: #ffffff;
 }
+nav ul {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    padding: 8px;
+}
 /*hero*/
 .hero {
     max-width: 100%;
@@ -33,6 +46,10 @@ nav {
     text-align: center;
     padding: 10px;
     background-color: rgb(50 112 89);
+    color: #ffffff;
+}
+ul a {
+    color: white;
 }
 .hero img {
   display: block;
@@ -53,12 +70,13 @@ h1 {
 }
 /*cards*/
 .cards {
-        width: 30%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
     }
 
 .card {
-  width: 100%;
-  margin-bottom: 16px;
+  width: 30%;
   padding: 10px;
   border: 2px solid #7a0451;
   background-color: #ffffff;
@@ -85,6 +103,9 @@ h1 {
     display: flex;
     flex-direction: row;
     justify-content: center;
+}
+.footer a {
+    padding: 10px;
 }
 
 /*media*/
@@ -115,7 +136,12 @@ nav {
     display: flex;
     justify-content: space-between;
     height: auto;
+    flex-direction: column;
 }
+nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
 }
 @media (max-width: 600px) {
     h1 {

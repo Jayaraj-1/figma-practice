@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="Contact Info">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=BBH+Bogle&family=Science+Gothic:wght@100..900&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="style.css">
+        <title>Contact Us</title>
+    </head>
+    <body>
+        <h1>Contact</h1>
+            <nav>
+                <div class="logo">GYM | ELURU</div>
+                    <ul>
+                        <li><a href="index.html" target="_blank">Home</a></li>
+                        <li><a href="contact.html" target="_blank">Contact</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                    </ul>
+            </nav>
+            <div class="container">
+                <form>
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" placeholder="Your Name" required>
+                    <label for="mail">Email</label>
+                    <input type="email" id="mail" name="mail" placeholder="example@gmail.com" required>
+                    <label for="phone">Phone No</label>
+                    <input type="text" id="phone" name="phone" maxlength="10">
+                    <label for="area">Area</label>
+                    <select id="area" name="area" required>
+                        <option value="" disabled selected>Choose a Option</option>
+                        <optgroup label="Local">
+                            <option>Eluru</option>
+                            <option>New Bus Stand</option>
+                        </optgroup>
+                        <optgroup label="Non-Local">
+                            <option>Junction</option>
+                            <option>Vij</option>
+                        </optgroup>
+                    </select>
+                    <p>Are you a member?</p>    
+                        <label for="member-yes"><input type="radio" id="member-yes" name="member" value="yes" required> Yes</label>
+                        <label for="member-no"><input type="radio" id="member-no" name="member" value="no"> No</label>
+                    <h4>Support Type</h4>
+                    <p>Support</p>
+                        <label for="support-chat"><input type="checkbox" id="support-chat" name="support-chat" checked> Chat</label>
+                        <label for="support-call"><input type="checkbox" id="support-call" name="support-call"> Call</label>
+                    <label for="fee">Consultation fee</label>
+                        <input type="text" id="fee" name="fee" value="Rs 300" readonly>
+                        <label for="message">Your message</label>
+                        <textarea id="message" name="message" rows="4" maxlength="200" placeholder="How can we help?"></textarea>
+                        <button type="submit">Submit</button>
+                        <button type="reset">Reset</button>
+                </form>
+                <h2>Opening Hours</h2>
+                    <table border="1">
+                        <caption>Gym timings</caption>
+                        <thead>
+                            <tr>
+                                <th>Day</th>
+                                <th>Opens</th>
+                                <th>Closes</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>Monday</td><td>5 AM</td><td>9 PM</td></tr>
+                            <tr><td>Tuesday</td><td>5 AM</td><td>9 PM</td></tr>
+                            <tr><td>Wednesday</td><td>5 AM</td><td>9 PM</td></tr>
+                            <tr><td>Thursday</td><td>5 AM</td><td>9 PM</td></tr>
+                            <tr><td>Friday</td><td>5 AM</td><td>9 PM</td></tr>
+                            <tr><td>Saturday</td><td>5 AM</td><td>9 PM</td></tr>
+                            <tr><td>Sunday</td><td colspan="2">Closed</td></tr>
+                        </tbody>
+                        <tfoot>
+                            <tr>
+                                <td colspan="3">Open 6 days a week</td>
+                            </tr>
+                        </tfoot>
+                    </table>
+                <h2>Openig Hours</h2>
+                <table border="1">
+                    <caption>Membership fees</caption>
+                        <thead>
+                            <tr>
+                                <th>Plan</th>
+                                <th>Period</th>
+                                <th>Fee</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td rowspan="2">Gym only</td>
+                                <td>Monthly</td>
+                                <td>Rs 800</td>
+                            </tr>
+                            <tr>
+                                <td>Yearly</td>
+                                <td>Rs 8000</td>
+                            </tr>
+                        </tbody>
+                        <tfoot>
+                            <tr>
+                                <td colspan="3">Open 6 days a week</td>
+                            </tr>
+                        </tfoot>
+                </table>
+                <table border="1">
+                    <thead>
+                        <tr>
+                            <th>Fees</th>
+                            <th>beginner</th>
+                            <th>Advanced</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Rs.</td>
+                            <td rowspan="2">500</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+    </body>
+</html>
