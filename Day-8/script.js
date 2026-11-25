@@ -1,36 +1,157 @@
-let studentName = "Jayaraj" ;
-let age = 22 ;
-let city = "Eluru" ;
-const english = 76 ;
-const social = 66 ;
-let isStudentpassed = true ;
+// Day 8: marks toolkit and guessing game.
+//marks
+const isvalidMarks = 100;
+let age = 12;
+const isMember = true;
+//grading marks
+function getgrades(marks){
+if (marks >= 75) {
+return "Distinction";
+}else if(marks >= 50) {
+     return "Pass";
+}
+else {
+    return "Fail";
+}
+}
+console.log("getgrades(90):",getgrades(90));
+console.log("getgrades(60):",getgrades(60));
+console.log("getgrades(30):",getgrades(30));
+//isvalid
+function isValidMarks(marks){
+    return marks>=0 && marks<=100;
+}
+console.log("isValidMarks(85):", isValidMarks(85));
+console.log("isValidMarks(-5):", isValidMarks(-5));
+console.log("isValidMarks(120):", isValidMarks(120));
+//even or odd
+function evenOrOdd(number){
+    if (number % 2 === 0) {
+    return "Even";
+}else {
+    return "Odd";
+} 
+}
+console.log(evenOrOdd(7));
+console.log(evenOrOdd(10));
 
-function greetStudent(studentName) {
-    console.log("Welcome " + studentName);
+function discountMessage(age,isMember){
+    if (age <12 || age >= 60 || isMember){
+        return "Discount";
+    }else {
+        return "No discount";
+    }
 }
-greetStudent(studentName);
-console.log(age);
-console.log(city);
-function calculateTotal(m1, m2) {
-    return m1 + m2 ;
-}
-const result = calculateTotal(english, social);
-console.log(result);
+console.log(discountMessage(8,false));
+console.log(discountMessage(30,false));
+console.log(discountMessage(30,true));
+console.log(discountMessage(65,false));
 
-function calculateAverage(total, subjects) {
-    return total / subjects ;
+//loops
+for (let i=1; i<=10; i++){
+ console.log(i);
 }
-const result1 = calculateAverage(result, 2);
-console.log(result1);
+for (let i=1; i<=10; i++){
+    if(i%2===0){
+        console.log(i);
+    }
+}
 
-function calculateArea(width, height) {
-    return width*height ;
+let i = 5;
+while (i>=1){
+    console.log(i);
+    i--;
 }
-const result3 = calculateArea(10, 5);
-console.log(result3);
-function calculatepercentage(obtainedMarks,maximumMarks) {
-    return (obtainedMarks/maximumMarks)*100 ;
+console.log("Go!");
+
+function sumTo(n){
+let sum=0;
+for (let i=1;i<=n;i++){
+    sum = sum+i;
 }
-const result4 = calculatepercentage(result, 200);
-console.log(result4);
-console.log(isStudent);
+return sum;
+}
+console.log("sumTo(5):",sumTo(5));
+console.log("sumTo(100):",sumTo(100));
+
+for (let i=1; i<=10;i++){
+    console.log(`7x${i}=${7*i}`);
+}
+
+for (let i=1;i<=100;i++){
+    if(i > 50 && i %7== 0){
+        console.log(i);
+        break;
+    }
+}
+
+//arrays
+
+const marks=[70,85,60,95,40];
+console.log(`first item:${marks[0]}`);
+console.log(`last item:${marks[4]}`);
+console.log(marks.length);
+
+function totalOf(list){
+    let total = 0;
+    for (i=0; i<list.length;i++){
+        total= total +list[i];
+    }
+    return total;
+}
+function averageOf(list){
+    return totalOf(list)/ list.length;
+}
+console.log(totalOf(marks));
+console.log(averageOf(marks));
+
+function highest(list) {
+    let highest = list[0];
+
+    for (let i = 1; i < list.length; i++) {
+        if (list[i] > highest) {
+            highest = list[i];
+        }
+    }
+
+    return highest;
+}
+console.log(highest(marks));
+marks.push(88);
+console.log("After push:",marks);
+marks.pop();
+console.log("After pop:",marks);
+console.log(marks.includes(60));
+console.log(marks.includes(100));
+
+const secret = Math.floor(Math.random()*100)+1;
+console.log(secret);
+
+for (let i = 1 ; i <= 7 ; i++){
+    let guess= Number(prompt("Guess a number"));
+
+if (guess < secret){
+    alert("Too Low");
+}else if (guess > secret){
+    alert("Too high");
+} else {
+    alert("Correct!");
+    break;
+}
+if (guess < 1 || guess > 100){
+    alert("Enter a number from 1 to 100");
+}
+let input = prompt("Guess a number");
+if (input === null) {
+    break;
+}
+}
+let guess = Number(input);
+found=true;
+let found=false;
+
+if (found === true) {
+    alert("You guessed the number!");
+} else {
+    alert("The secret number was " + secret);
+}
