@@ -8,3 +8,11 @@ button.addEventListener ("click", function(){
     button.textContent="Clicked!";
     
 });
+
+
+
+
+
+const count=document.querySelector("#count");
+
+
