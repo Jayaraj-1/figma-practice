@@ -1,0 +1,44 @@
+/*buttons*/
+.highlight {
+    background-color: yellow;
+    font-weight: bold;
+}
+
+.dark {
+    background-color: black;
+    color: white;
+}
+
+.hidden {
+    display: none;
+}
+
+/*menu-btn*/
+.menu-btn {
+    display: none;
+}
+
+/*nav*/
+nav ul {
+    display: flex;
+}
+
+/*phone screen*/
+@media (max-width:600px) {
+    .menu-btn {
+        display: flex;
+    }
+
+    nav ul {
+        display: none;
+    }
+
+    nav ul.open {
+        display: flex;
+        flex-direction: column;
+    }
+
+    nav {
+        height: auto;
+    }
+}
