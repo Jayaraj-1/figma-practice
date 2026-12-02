@@ -1,0 +1,30 @@
+/*body*/
+body {
+    background-color: azure;
+}
+
+/*form*/
+form {
+    display: grid;
+    grid-template-columns: auto;
+    gap: 5px;
+    width: 450px;
+    border: 2px solid;
+}
+
+/*button*/
+button {
+    border: 1px solid;
+    padding: 10px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+/*error*/
+.error {
+    color: red;
+}
+
+.invalid {
+    border: red;
+}
